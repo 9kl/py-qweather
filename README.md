@@ -1,14 +1,14 @@
-# lsy-qweather-sdk
+# lsyiot-qweather-sdk
 
 和风天气开发服务 Python SDK
 
-[![PyPI version](https://badge.fury.io/py/lsy-qweather-sdk.svg)](https://badge.fury.io/py/lsy-qweather-sdk)
-[![Python Version](https://img.shields.io/pypi/pyversions/lsy-qweather-sdk.svg)](https://pypi.org/project/lsy-qweather-sdk/)
+[![PyPI version](https://badge.fury.io/py/lsyiot-qweather-sdk.svg)](https://badge.fury.io/py/lsyiot-qweather-sdk)
+[![Python Version](https://img.shields.io/pypi/pyversions/lsyiot-qweather-sdk.svg)](https://pypi.org/project/lsyiot-qweather-sdk/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 📋 简介
 
-`lsy-qweather-sdk` 是和风天气开发服务的非官方Python SDK，为开发者提供简单易用的天气数据接口。支持实时天气、天气预报、逐小时预报和天气预警等功能。
+`lsyiot-qweather-sdk` 是和风天气开发服务的非官方Python SDK，为开发者提供简单易用的天气数据接口。支持实时天气、天气预报、逐小时预报和天气预警等功能。
 
 ### ✨ 主要特性
 
@@ -34,13 +34,13 @@
 ### 安装
 
 ```bash
-pip install lsy-qweather-sdk
+pip install lsyiot-qweather-sdk
 ```
 
 ### 基本使用
 
 ```python
-from py_qweather import WeatherAPI
+from lsyiot_qweather_sdk import WeatherAPI
 
 # 创建API实例
 api = WeatherAPI("your_api_key_here")
@@ -378,7 +378,7 @@ print(data_dict)
 SDK提供了完善的异常处理机制：
 
 ```python
-from py_qweather import (
+from lsyiot_qweather_sdk import (
     WeatherAPI, 
     WeatherError, 
     WeatherNetworkError,
@@ -418,7 +418,7 @@ except WeatherError as e:
 ### 天气监控应用
 
 ```python
-from py_qweather import WeatherAPI, WeatherError
+from lsyiot_qweather_sdk import WeatherAPI, WeatherError
 import time
 
 def weather_monitor():
@@ -510,8 +510,8 @@ if __name__ == "__main__":
 
 - [和风天气开发平台](https://dev.qweather.com/)
 - [和风天气API文档](https://dev.qweather.com/docs/api/)
-- [项目源码](https://github.com/9kl/py-qweather)
-- [问题反馈](https://github.com/9kl/py-qweather/issues)
+- [项目源码](https://github.com/9kl/lsyiot_qweather_sdk)
+- [问题反馈](https://github.com/9kl/lsyiot_qweather_sdk/issues)
 
 ## 📄 许可证
 
@@ -525,10 +525,10 @@ if __name__ == "__main__":
 
 如果您在使用过程中遇到问题，可以通过以下方式获取帮助：
 
-1. 查看 [常见问题](https://github.com/9kl/py-qweather/wiki/FAQ)
-2. [提交Issue](https://github.com/9kl/py-qweather/issues)
+1. 查看 [常见问题](https://github.com/9kl/lsyiot_qweather_sdk/wiki/FAQ)
+2. [提交Issue](https://github.com/9kl/lsyiot_qweather_sdk/issues)
 3. 发送邮件至：chinafengheping@outlook.com
 
 ---
 
-Made with ❤️ by lsy-qweather-sdk contributors
+Made with ❤️ by lsyiot-qweather-sdk contributors
