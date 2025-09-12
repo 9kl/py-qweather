@@ -39,7 +39,7 @@ class WeatherNow:
         self.dew = dew  # 露点温度。可能为空
 
     def to_json(self):
-        return json.dumps(self.__dict__, ensure_ascii=False)
+        return self.__dict__
 
 
 class WeatherDaily:
@@ -102,7 +102,7 @@ class WeatherDaily:
         self.uvIndex = uvIndex  # 紫外线强度指数
 
     def to_json(self):
-        return json.dumps(self.__dict__, ensure_ascii=False)
+        return self.__dict__
 
 
 class WeatherHourly:
@@ -139,7 +139,7 @@ class WeatherHourly:
         self.dew = dew  # 露点温度。可能为空
 
     def to_json(self):
-        return json.dumps(self.__dict__, ensure_ascii=False)
+        return self.__dict__
 
 
 class WeatherWarning:
@@ -180,7 +180,7 @@ class WeatherWarning:
         self.related = related  # 与本条预警相关联的预警ID，可能为空
 
     def to_json(self):
-        return json.dumps(self.__dict__, ensure_ascii=False)
+        return self.__dict__
 
 
 class WeatherRefer:
@@ -189,7 +189,7 @@ class WeatherRefer:
         self.license = license  # 数据许可或版权声明，可能为空
 
     def to_json(self):
-        return json.dumps(self.__dict__, ensure_ascii=False)
+        return self.__dict__
 
 
 class WeatherResult:
@@ -201,16 +201,13 @@ class WeatherResult:
         self.refer = refer  # 数据来源和许可
 
     def to_json(self):
-        return json.dumps(
-            {
-                "code": self.code,
-                "updateTime": self.updateTime,
-                "fxLink": self.fxLink,
-                "now": self.now.__dict__,
-                "refer": self.refer.__dict__,
-            },
-            ensure_ascii=False,
-        )
+        return {
+            "code": self.code,
+            "updateTime": self.updateTime,
+            "fxLink": self.fxLink,
+            "now": self.now.__dict__,
+            "refer": self.refer.__dict__,
+        }
 
 
 class WeatherDailyResult:
@@ -222,16 +219,13 @@ class WeatherDailyResult:
         self.refer = refer  # 数据来源和许可
 
     def to_json(self):
-        return json.dumps(
-            {
-                "code": self.code,
-                "updateTime": self.updateTime,
-                "fxLink": self.fxLink,
-                "daily": [day.__dict__ for day in self.daily],
-                "refer": self.refer.__dict__,
-            },
-            ensure_ascii=False,
-        )
+        return {
+            "code": self.code,
+            "updateTime": self.updateTime,
+            "fxLink": self.fxLink,
+            "daily": [day.__dict__ for day in self.daily],
+            "refer": self.refer.__dict__,
+        }
 
 
 class WeatherHourlyResult:
@@ -243,16 +237,13 @@ class WeatherHourlyResult:
         self.refer = refer  # 数据来源和许可
 
     def to_json(self):
-        return json.dumps(
-            {
-                "code": self.code,
-                "updateTime": self.updateTime,
-                "fxLink": self.fxLink,
-                "hourly": [hour.__dict__ for hour in self.hourly],
-                "refer": self.refer.__dict__,
-            },
-            ensure_ascii=False,
-        )
+        return {
+            "code": self.code,
+            "updateTime": self.updateTime,
+            "fxLink": self.fxLink,
+            "hourly": [hour.__dict__ for hour in self.hourly],
+            "refer": self.refer.__dict__,
+        }
 
 
 class WeatherWarningResult:
@@ -264,16 +255,13 @@ class WeatherWarningResult:
         self.refer = refer  # 数据来源和许可
 
     def to_json(self):
-        return json.dumps(
-            {
-                "code": self.code,
-                "updateTime": self.updateTime,
-                "fxLink": self.fxLink,
-                "warning": [w.__dict__ for w in self.warning],
-                "refer": self.refer.__dict__,
-            },
-            ensure_ascii=False,
-        )
+        return {
+            "code": self.code,
+            "updateTime": self.updateTime,
+            "fxLink": self.fxLink,
+            "warning": [w.__dict__ for w in self.warning],
+            "refer": self.refer.__dict__,
+        }
 
 
 class WeatherAPI:

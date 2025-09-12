@@ -5,7 +5,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="lsyiot-qweather-sdk",
-    version="1.0.0",
+    version="1.0.1",
     author="fhp",
     author_email="chinafengheping@outlook.com",
     description="和风天气开发服务Python接口（https://dev.qweather.com）",
